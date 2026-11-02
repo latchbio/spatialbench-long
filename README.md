@@ -29,6 +29,10 @@ Paper: https://latch.bio/spatialbench-long
 | grok-4.3 | pi | 72 | 3 | 4.17% |
 | gemini-2.5-pro | pi | 72 | 1 | 1.39% |
 
+## Updated leaderboard
+
+For results from newer model-and-harness evaluations, see the [SpatialBench-Long leaderboard](https://benchmarks.bio/spatial-long), part of the [benchmarks.bio](https://benchmarks.bio/) suite.
+
 ## Citing
 
 ```bibtex
